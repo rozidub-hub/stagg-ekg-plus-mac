@@ -2,9 +2,11 @@
 
 A small macOS app that controls a **Fellow Stagg EKG+** electric kettle over Bluetooth: turn it on and off, set the temperature, and watch the water heat up, from a control panel on my desktop.
 
-<!-- DEMO: replace this comment with your demo video or GIF.
-     Easiest: drag a short screen recording (.mp4 or .mov, under 10 MB) into this README
-     while editing it on GitHub, and GitHub embeds it here automatically. -->
+
+
+https://github.com/user-attachments/assets/88118d28-4f45-4176-9ae8-bc12073dd415
+
+
 
 <p align="center"><img src="docs/panel.png" alt="Stagg Kettle control panel" width="420"></p>
 
